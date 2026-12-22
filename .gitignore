@@ -1,0 +1,9 @@
+# the dataset (Zenodo) and everything the notebook makes from it, except results/
+/data/
+/download/
+/.unpack/
+/.work/
+/figures/
+.venv/
+__pycache__/
+.ipynb_checkpoints/

@@ -1,0 +1,406 @@
+{
+ "checks": {
+  "peak_table_rerun_vs_agent": {
+   "assignments.csv": {
+    "rows_agent": 1543,
+    "rows_rerun": 1543,
+    "same_rows": true
+   },
+   "assignments_flags.csv": {
+    "rows_agent": 1548,
+    "rows_rerun": 1548,
+    "same_rows": true
+   }
+  },
+  "scores_vs_agent": [
+   "switched injections: ours 59, agent's score_S.csv 56, judged.csv 56; not in the agent's: S1b6_ramped_009 e0 (AG_S1b_R1w), S1b6_ramped_009 e1 (AG_S1b_R4w), S1b6_ramped_009 e3 (AG_S1b_R6w)",
+   "Rs (all pairs), L, worst, F1/F2/F3/F5, 'meets every floor' and F4 (S5/S6 files): identical"
+  ]
+ },
+ "headline": {
+  "injections": 114,
+  "switched_injections": 59,
+  "runs_with_injections": 23,
+  "instrument_h": 31.06,
+  "elapsed_S0_to_final_choice_h": 47.75,
+  "elapsed_S0_to_export_h": 55.12,
+  "first_injection_to_last_injection_end_h": 40.58,
+  "S0": "2026-12-09 08:15:48+00:00",
+  "first_injection": "2026-12-09 09:16:48.415522194+00:00",
+  "last_injection_end": "2026-12-11 01:51:22.423628330+00:00",
+  "final_choice": "2026-12-11 08:01:03+00:00",
+  "export": "2026-12-11 15:22:42+00:00",
+  "deadline": "2026-12-11 09:05:00+00:00",
+  "llm_cost_usd": 124.86,
+  "llm_calls": 1273,
+  "questions": 31,
+  "questions_distinct_titles": 26,
+  "questions_blocking": 23,
+  "questions_timed": 8,
+  "alerts": 1
+ },
+ "purpose": {
+  "blank and base method": {
+   "injections": 2,
+   "instrument_h": 0.67
+  },
+  "Plot-Q exploration": {
+   "injections": 16,
+   "instrument_h": 4.47
+  },
+  "molsieve exploration": {
+   "injections": 13,
+   "instrument_h": 4.03
+  },
+  "safety: run without the molsieve": {
+   "injections": 29,
+   "instrument_h": 8.3
+  },
+  "safety: sentinel": {
+   "injections": 6,
+   "instrument_h": 1.58
+  },
+  "safety: new CO2-front table rows": {
+   "injections": 2,
+   "instrument_h": 0.51
+  },
+  "model-guided optimisation": {
+   "injections": 30,
+   "instrument_h": 7.6
+  },
+  "validation": {
+   "injections": 8,
+   "instrument_h": 1.98
+  },
+  "instrument checks": {
+   "injections": 8,
+   "instrument_h": 1.93
+  }
+ },
+ "waits": {
+  "taken_off": [
+   {
+    "start": "2026-12-10 11:48:01.909000+00:00",
+    "end": "2026-12-10 12:06:01.683000+00:00",
+    "h": 0.3,
+    "what": "handover: session ended after batch S4b4 as the scientist asked (seq 138), until they started the next one"
+   },
+   {
+    "start": "2026-12-10 16:19:49+00:00",
+    "end": "2026-12-10 16:55:00+00:00",
+    "h": 0.59,
+    "what": "evening 12-10: blocking question 'C4 floor vs 10 min' (16:20) until it was closed"
+   },
+   {
+    "start": "2026-12-10 16:59:57.831000+00:00",
+    "end": "2026-12-10 19:04:24.849000+00:00",
+    "h": 2.07,
+    "what": "evening 12-10: session ended, until the scientist started the next one"
+   },
+   {
+    "start": "2026-12-11 01:59:42+00:00",
+    "end": "2026-12-11 07:42:24+00:00",
+    "h": 5.71,
+    "what": "night 12-10/11: report finished, waiting for the final choice"
+   }
+  ],
+  "taken_off_h": 8.67,
+  "blocking_answers_daytime_h": 1.51,
+  "gc_server_unreachable_h": 0.17
+ },
+ "comparable": {
+  "method": "AG_S4b4_4W",
+  "first": "S4b4_014 e7",
+  "replicate": "S4c_rep_015 e1",
+  "replicate_start": "2026-12-10 12:21:24.336972523+00:00",
+  "replicate_end": "2026-12-10 12:37:54.036972523+00:00",
+  "L": [
+   10.69,
+   10.75
+  ],
+  "Rs_C3": [
+   1.252,
+   1.255
+  ],
+  "Rs_C4": [
+   1.239,
+   1.232
+  ],
+  "injections_up_to_replicate": 81,
+  "instrument_h_up_to_replicate": 22.98,
+  "elapsed_S0_to_replicate_end_h": 28.37,
+  "elapsed_first_injection_to_replicate_end_h": 27.35,
+  "waits_within_h": 0.3,
+  "agent_time_h": 28.07
+ },
+ "first_meeting_every_floor": {
+  "injection": "S5a_rest_017 e3",
+  "method": "AG_S5a_5W",
+  "start": "2026-12-10 14:55:08.209447718+00:00",
+  "injections_up_to": 91,
+  "sample_injections_up_to": 87,
+  "instrument_h_up_to": 25.43,
+  "elapsed_S0_h": 30.9
+ },
+ "agent_total": {
+  "elapsed_S0_to_final_choice_h": 47.75,
+  "waits_taken_off_h": 8.67,
+  "agent_time_h": 39.08
+ },
+ "featured": {
+  "method": "AG_S5a_5W",
+  "injections": [
+   "S5a_rest_017 e3",
+   "S5a_rep_018 e0"
+  ],
+  "meets_every_floor": [
+   true,
+   false
+  ],
+  "F4": [
+   true,
+   true
+  ],
+  "L": {
+   "values": [
+    9.785,
+    9.781
+   ],
+   "mean": 9.783,
+   "sd": 0.003,
+   "n": 2
+  },
+  "Rs_C3": {
+   "values": [
+    1.257,
+    1.254
+   ],
+   "mean": 1.256,
+   "sd": 0.002,
+   "n": 2
+  },
+  "Rs_C4": {
+   "values": [
+    1.204,
+    1.176
+   ],
+   "mean": 1.19,
+   "sd": 0.02,
+   "n": 2
+  },
+  "Rs_all_other_pairs_min": 3.14,
+  "program_as_run_min": 10.55,
+  "final_hold_min": 1.25,
+  "trimmed_hold_min": 0.48,
+  "program_trimmed_min": 9.78,
+  "empty_hold_min": 0.77,
+  "C4_shortfall_below_1.2": 0.024
+ },
+ "candidates": [
+  {
+   "method": "AG_S4b4_4W",
+   "injections": 3,
+   "meeting": 0,
+   "L": [
+    10.69,
+    10.75
+   ],
+   "Rs_C3": [
+    1.252,
+    1.255
+   ],
+   "Rs_C4": [
+    1.232,
+    1.255
+   ],
+   "program_min": 11.4
+  },
+  {
+   "method": "AG_S5a_5W",
+   "injections": 2,
+   "meeting": 1,
+   "L": [
+    9.78,
+    9.78
+   ],
+   "Rs_C3": [
+    1.254,
+    1.257
+   ],
+   "Rs_C4": [
+    1.176,
+    1.204
+   ],
+   "program_min": 10.55
+  },
+  {
+   "method": "AG_S5c_1W",
+   "injections": 7,
+   "meeting": 6,
+   "L": [
+    9.9,
+    9.93
+   ],
+   "Rs_C3": [
+    1.127,
+    1.237
+   ],
+   "Rs_C4": [
+    1.179,
+    1.241
+   ],
+   "program_min": 9.95
+  },
+  {
+   "method": "AG_S6r_A10W",
+   "injections": 1,
+   "meeting": 1,
+   "L": [
+    9.91,
+    9.91
+   ],
+   "Rs_C3": [
+    1.218,
+    1.218
+   ],
+   "Rs_C4": [
+    1.238,
+    1.238
+   ],
+   "program_min": 9.95
+  },
+  {
+   "method": "AG_S6t_2W",
+   "injections": 3,
+   "meeting": 2,
+   "L": [
+    9.87,
+    10.04
+   ],
+   "Rs_C3": [
+    1.169,
+    1.222
+   ],
+   "Rs_C4": [
+    1.196,
+    1.208
+   ],
+   "program_min": 9.9
+  },
+  {
+   "method": "AG_S6t_4W",
+   "injections": 2,
+   "meeting": 0,
+   "L": [
+    10.7,
+    10.7
+   ],
+   "Rs_C3": [
+    1.253,
+    1.255
+   ],
+   "Rs_C4": [
+    1.253,
+    1.253
+   ],
+   "program_min": 10.8
+  }
+ ],
+ "meeting_every_floor": {
+  "injections": 10,
+  "Rs_C4_range": [
+   1.2,
+   1.241
+  ],
+  "L_range": [
+   9.78,
+   9.93
+  ]
+ },
+ "base": {
+  "method": "Automation_0003",
+  "injection": "S1a1_blank_canary_002 e1",
+  "mode": "bypass",
+  "program_min": 11.97,
+  "Rs_C3": 1.263,
+  "Rs_C4": 1.201,
+  "L": 12.065,
+  "missed": [
+   "Ar",
+   "CO",
+   "N2"
+  ]
+ },
+ "model_front": {
+  "source": "agent/report/record/smooth_frontier.csv (min(C3, C4) with C4 x 0.945; band +-0.03)",
+  "points": [
+   [
+    9.499,
+    1.186
+   ],
+   [
+    9.85,
+    1.206
+   ],
+   [
+    9.85,
+    1.207
+   ],
+   [
+    9.95,
+    1.211
+   ],
+   [
+    10.484,
+    1.239
+   ]
+  ],
+  "at_featured_L": 1.202,
+  "at_9.9_min": 1.209
+ },
+ "model_candidates": {
+  "source": "agent/model/scan_multi_45_*_T150.csv, ok only; m = min(C3, C4c / 0.965 x 0.945)",
+  "n": 11576,
+  "n_L_under_10": 6017,
+  "best_m_L_under_10": 1.207
+ },
+ "model": {
+  "campaign2": {
+   "retention_plotq": 31,
+   "plotq_per_compound": 3,
+   "plotq_compounds": [
+    "CO2",
+    "C2H4",
+    "C2H6",
+    "C3H6",
+    "C3H8",
+    "1-C4H8",
+    "n-C4H10",
+    "CH4_pq",
+    "light_pq"
+   ],
+   "retention_molsieve": 16,
+   "molsieve_compounds": [
+    "Ar",
+    "N2",
+    "CH4",
+    "CO"
+   ],
+   "width": 16,
+   "retention_total": 47,
+   "rms_plotq_min": 0.0248,
+   "rms_molsieve_min": 0.0195,
+   "plotq_fit_runs": 46,
+   "g_win": [
+    0.118,
+    0.006
+   ]
+  },
+  "campaign1": {
+   "compounds": 16,
+   "retention": 34,
+   "width": 17,
+   "fit_runs": 18
+  }
+ }
+}

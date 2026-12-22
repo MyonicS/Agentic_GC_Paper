@@ -1,0 +1,8 @@
+datahugger
+h5py
+ipykernel
+matplotlib
+numpy>=2.0
+pandas>=2.2
+rdkit
+scipy
